@@ -1,0 +1,299 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Aarav Sharma",
+      "email": "admin@fitpulse.com",
+      "role": "admin",
+      "salt": "dbd5dedb57f8a88d491c5faebab64bcb",
+      "passwordHash": "12c2a3edf1bf77d1c27e70b42b9c02415c58d2b145ee32ce4ab5be0aacde26ef",
+      "createdAt": "2026-01-10T09:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "name": "Priya Nair",
+      "email": "member@fitpulse.com",
+      "role": "member",
+      "salt": "1517dd3dfa29d5bee972b350788d29fb",
+      "passwordHash": "da512dc042196b12d1a59eb83f472dd2af873ed6f1309df09b54614bf704b728",
+      "createdAt": "2026-02-14T11:30:00.000Z"
+    },
+    {
+      "name": "prasad gara",
+      "email": "gara2003@gmail.com",
+      "role": "admin",
+      "salt": "30c61825cc61fbc56ddb5b485e53f634",
+      "passwordHash": "e91bd33df6309f1c153329a2d0e7ccd88a21d524694dd7a204977a6ec80a517f",
+      "createdAt": "2026-12-08T04:53:01.994Z",
+      "id": "RbQJYGQ"
+    }
+  ],
+  "members": [
+    {
+      "id": "1",
+      "name": "Rohan Verma",
+      "email": "rohan.verma@example.com",
+      "phone": "+91 98765 43210",
+      "plan": "VIP",
+      "status": "Active",
+      "budget": "High",
+      "fee": 4999,
+      "currency": "INR",
+      "joinDate": "2026-01-15",
+      "expiryDate": "2027-01-15",
+      "goal": "Strength & Hypertrophy",
+      "trainer": "Vikram Rathore",
+      "highlight": "Personal Training + Sauna",
+      "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80",
+      "description": "Dedicated strength athlete training 5 days a week with personalized nutrition and recovery tracking.",
+      "features": [
+        "All-Day Gym Access",
+        "4 Personal Training Sessions/Mo",
+        "Body Composition Scan",
+        "Sauna & Recovery Lounge"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Ananya Deshmukh",
+      "email": "ananya.d@example.com",
+      "phone": "+91 98234 56789",
+      "plan": "Pro",
+      "status": "Active",
+      "budget": "Medium",
+      "fee": 2999,
+      "currency": "INR",
+      "joinDate": "2026-03-01",
+      "expiryDate": "2026-09-01",
+      "goal": "Functional Fitness & Mobility",
+      "trainer": "Meera Kulkarni",
+      "highlight": "Group Classes Included",
+      "image": "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80",
+      "description": "Attends morning HIIT and Vinyasa mobility sessions focused on endurance and core stability.",
+      "features": [
+        "Unlimited Group Classes",
+        "Cardio & Functional Zone",
+        "Monthly Fitness Assessment",
+        "Locker Facility"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Kabir Malhotra",
+      "email": "kabir.m@example.com",
+      "phone": "+91 97111 22334",
+      "plan": "Basic",
+      "status": "Active",
+      "budget": "Low",
+      "fee": 1499,
+      "currency": "INR",
+      "joinDate": "2026-05-10",
+      "expiryDate": "2026-08-10",
+      "goal": "Fat Loss & Cardio",
+      "trainer": "Siddharth Joshi",
+      "highlight": "Morning Floor Access",
+      "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80",
+      "description": "Consistent morning treadmill and circuit training routine aiming for steady cardiovascular conditioning.",
+      "features": [
+        "Off-Peak Gym Floor Access",
+        "Cardio Equipment",
+        "Orientation Session",
+        "Shower & Changing Room"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Sneha Iyer",
+      "email": "sneha.iyer@example.com",
+      "phone": "+91 99001 44556",
+      "plan": "VIP",
+      "status": "Frozen",
+      "budget": "High",
+      "fee": 5499,
+      "currency": "INR",
+      "joinDate": "2025-11-20",
+      "expiryDate": "2026-11-20",
+      "goal": "Athletic Conditioning",
+      "trainer": "Vikram Rathore",
+      "highlight": "Membership Temporarily Paused",
+      "image": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=800&q=80",
+      "description": "Marathon preparation program currently on a 30-day travel freeze, resuming next month.",
+      "features": [
+        "24/7 Priority Access",
+        "Custom Marathon Coaching",
+        "Sports Physiotherapy Check",
+        "Nutrition Plan"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Devansh Kapoor",
+      "email": "devansh.k@example.com",
+      "phone": "+91 98450 11223",
+      "plan": "Pro",
+      "status": "Expired",
+      "budget": "Medium",
+      "fee": 2799,
+      "currency": "INR",
+      "joinDate": "2025-09-01",
+      "expiryDate": "2026-03-01",
+      "goal": "CrossFit & Agility",
+      "trainer": "Arjun Menon",
+      "highlight": "Renewal Pending",
+      "image": "https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=800&q=80",
+      "description": "Completed a 6-month CrossFit transformation block; eligible for loyalty renewal discount.",
+      "features": [
+        "CrossFit Rig Access",
+        "Group WOD Classes",
+        "InBody Scan",
+        "Community Events"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Zoya Khan",
+      "email": "zoya.khan@example.com",
+      "phone": "+91 98190 77889",
+      "plan": "Basic",
+      "status": "Active",
+      "budget": "Low",
+      "fee": 1699,
+      "currency": "INR",
+      "joinDate": "2026-06-05",
+      "expiryDate": "2026-12-05",
+      "goal": "Core & Flexibility",
+      "trainer": "Meera Kulkarni",
+      "highlight": "Starter Wellness Pack",
+      "image": "https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=800&q=80",
+      "description": "Focused on posture correction, pilates fundamentals, and steady strength progression.",
+      "features": [
+        "Standard Gym Access",
+        "Mat & Mobility Studio",
+        "Fitness Tracker Sync",
+        "Hydration Station"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "1",
+      "name": "Vikram Rathore",
+      "specialty": "Strength",
+      "budget": "Elite",
+      "experience": "9 Years",
+      "rating": 4.9,
+      "hourlyRate": 1800,
+      "currency": "INR",
+      "availability": "Mon - Sat (6 AM - 2 PM)",
+      "highlight": "NSCA Certified Strength Coach",
+      "image": "https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=800&q=80",
+      "description": "Former national powerlifter specializing in compound lifts, progressive overload, and injury-safe hypertrophy programming.",
+      "certifications": [
+        "NSCA-CSCS",
+        "Precision Nutrition Level 1",
+        "Olympic Lifting Specialist",
+        "CPR & First Aid Certified"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Meera Kulkarni",
+      "specialty": "Yoga",
+      "budget": "Premium",
+      "experience": "7 Years",
+      "rating": 4.8,
+      "hourlyRate": 1200,
+      "currency": "INR",
+      "availability": "Mon - Fri (7 AM - 6 PM)",
+      "highlight": "500-Hour RYT Mobility Expert",
+      "image": "https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=800&q=80",
+      "description": "Integrates Ashtanga flow, breathwork, and joint mobility drills to accelerate athletic recovery and reduce stiffness.",
+      "certifications": [
+        "500-Hour Registered Yoga Teacher",
+        "FRC Mobility Specialist",
+        "Pilates Mat Certified",
+        "Mindfulness Coach"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Arjun Menon",
+      "specialty": "CrossFit",
+      "budget": "Elite",
+      "experience": "8 Years",
+      "rating": 4.7,
+      "hourlyRate": 1600,
+      "currency": "INR",
+      "availability": "Tue - Sun (5 AM - 1 PM)",
+      "highlight": "CrossFit Level 3 Trainer",
+      "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80",
+      "description": "High-energy functional conditioning coach leading metabolic WODs, kettlebell complexes, and gymnastics skill work.",
+      "certifications": [
+        "CrossFit Level 3 (CF-L3)",
+        "Kettlebell Athletics Coach",
+        "Sports Conditioning Diploma",
+        "AED Certified"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Siddharth Joshi",
+      "specialty": "Cardio",
+      "budget": "Standard",
+      "experience": "5 Years",
+      "rating": 4.5,
+      "hourlyRate": 900,
+      "currency": "INR",
+      "availability": "Mon - Sat (4 PM - 9 PM)",
+      "highlight": "HIIT & Endurance Specialist",
+      "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80",
+      "description": "Designs heart-rate zone intervals, rowing sprints, and sustainable fat-loss programs tailored for busy professionals.",
+      "certifications": [
+        "ACE Personal Trainer",
+        "Spinning & HIIT Instructor",
+        "Metabolic Conditioning",
+        "First Aid Certified"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Riya Sen",
+      "specialty": "Strength",
+      "budget": "Premium",
+      "experience": "6 Years",
+      "rating": 4.8,
+      "hourlyRate": 1350,
+      "currency": "INR",
+      "availability": "Mon - Sat (8 AM - 5 PM)",
+      "highlight": "Body Recomposition Coach",
+      "image": "https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&w=800&q=80",
+      "description": "Empowers beginners and intermediate lifters with structured resistance blocks and evidence-based macro coaching.",
+      "certifications": [
+        "NASM-CPT",
+        "Corrective Exercise Specialist",
+        "Women's Strength Coaching",
+        "Nutrition Science Certificate"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Karan Gill",
+      "specialty": "Cardio",
+      "budget": "Standard",
+      "experience": "4 Years",
+      "rating": 4.4,
+      "hourlyRate": 850,
+      "currency": "INR",
+      "availability": "Wed - Sun (6 AM - 3 PM)",
+      "highlight": "Boxing & Agility Conditioning",
+      "image": "https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=800&q=80",
+      "description": "Combines pad work, footwork ladders, and aerobic circuits for explosive stamina and stress relief.",
+      "certifications": [
+        "Boxercise Certified Coach",
+        "ISSA Fitness Trainer",
+        "Agility & Speed Specialist",
+        "CPR Certified"
+      ]
+    }
+  ]
+}
