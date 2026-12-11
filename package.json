@@ -27,11 +27,3 @@
     "vite": "^6.2.0"
   }
 }
-```[cite: 12, 13, 14]
-
-*Verification:* Run `npm install` and then `npm run build` in `C:\PFS\Frontend\project`. Both commands should exit with status `0` and generate `dist/`[cite: 3, 7, 12].
-
-### Step 2: Run FitPulse Locally First
-1. In your first terminal (inside `C:\PFS\Frontend\project`), start JSON Server:
-   ```bash
-   npm run server
